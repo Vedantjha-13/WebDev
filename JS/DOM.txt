@@ -1,0 +1,60 @@
+dom is a tree okie
+
+document.getelementbyid()
+document.getelementbyid().setAttribute("key","value")
+document.getelementbyid().getAttribute("key")
+document.getelementbyid().innerHTML
+document.getelementbyclassname()
+// we can also assign the value of DOM to variable
+const title = document.getelementbyid('title')
+
+
+//now css 
+title.style.backgroundcolor='green'
+title.style.borderRadius='5px'
+title.style.padding='15px'
+
+title.innerHTML
+title.textContent
+title.inner.Text
+
+//difference btw innerText and innerContent is innerText will only give the content after applying the css (specifically exp - screen: none) but innerContent will give throughout Text
+
+document.querySelector('h1')
+for css selector
+document.querySelector('#title')
+document.querySelector('.heading')
+document.querySelector('input[type="password"])
+
+document.querySelector('ul')
+const myul=document.querySelector('ul')
+myul.querySelector('li')
+
+const turngreen =myul.querySelector('li')
+turngreen.style.backgroundcolor ="green"
+turngreen.style.padding ="10px"
+turngreen.innerHTML = "five"
+
+document.querySelectorAll('li')
+
+nodelist looks like array but is different from array
+
+tempLilist.style.color='green'
+
+templilist.foreach((li)=>{
+    l.style.backgroundcolor='green'
+})
+
+const tempclasslist = document.getelementbyclassname('list-item')
+cant use foreach in html collection so convert them to array 
+converting html collection to array
+
+Array.from(tempclasslist)
+
+const myconvertedArray = Array.from(tempclasslist)
+myconvertedArray.foreach(function(li)){
+    li.style.color='orange'
+}
+
+
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>async code</title>
+</head>
+<body>
+    <h1>
+        yo bro do it for yourself
+    </h1>
+    <button id="stop">stop</button>
+</body>
+<script>
+    // async code- means the execution of a funciton is done after some time 
+    //setTimeout(function(){},timeout);
+    //write a function and then pass its refrence
+    const vedant=function(){console.log("vedant")};
+    //setTimeout(vedant, 2000);
+    //USING ASYNC FUNTION ON QUERYSELECTOR
+    const changetext= function(){document.querySelector('h1').innerHTML="best JS series"};
+    setTimeout(changetext,2000);
+    //USING CLEARTIMEOUT TO LOOK CLEARING UP THE TIMEOUT
+    const changeME= setTimeout(changetext,2000)
+    document.querySelector('#stop').addEventListener('click',function(){
+        clearTimeout(changeME)
+        console.log("STOPPED")
+    })
+</script>
+</html>

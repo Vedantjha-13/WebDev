@@ -1,0 +1,10 @@
+const name = require('./4-name.js')
+const sayhi=require('./5-utils.js')
+const data = require('./6-alternative-flavors.js')
+require('./7-mind-grende.js')
+// console.log(name)
+// console.log(data)
+// sayhi('khushi')
+//  sayhi(name.chavvi)
+//  sayhi(name.niharika)
+

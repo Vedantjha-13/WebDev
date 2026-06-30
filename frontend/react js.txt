@@ -1,0 +1,82 @@
+react js
+npx - executor
+createfile_name - > utility
+
+file cleaning and starting
+
+npm create filename
+
+npm run start / build / test / eject
+
+in the file structure delete the webvitals file, setuptests file, logo file , and all css file and then edit the app.js write name and you will see that we are importing the app.js to index.js and through the jsx code it will compile and work
+
+use the above given code to run the app
+
+
+vite - build tool- aim to provide a faster and leaner development exp. for modern web projects.
+2 major parts - dev server and build command that bundles your code with rollup (bundler)
+npm run dev/ build / lint / preview
+
+
+understanding the structure 
+
+react and reactDOM are two libraries used to manipulate the web`s dom.
+react is foundational library
+reactDOM is the implementation of the library on app.
+
+in index.js we rendered app
+and app.js = function return html lastly export function and then it will be rendered through index.js
+
+finally main file - index.html kahin na kahin se react inject krni hoti hai
+ReactDOM->createroot banaya -> createroot expect krta hai html se ek element select krke dedo
+
+
+in vite they inject the main.jsx file directly through scripting tag
+
+react only return one element so we use </> which is a fragment .
+
+filename and the function name should be capital for creating component
+
+
+.jsx is used to return the html
+
+
+
+creating our own react library and jsx
+
+
+so we write element in the form of a tree 
+where we tell about its type, props which include the href target and many mroe 
+and then chrildren in the end
+
+a method to render the element
+
+{}-> expression -> evaluated expression-> final outcome->evalution done before during decalaration of variale and all
+
+virtual dom fibre and reconsilation
+
+create root method- bts - poora dom like structure create krta hai.. loading wala idea kyuki poora ka poora dom repaint hora hai
+
+virtual dom -> poora dom trace krskte ho tree like structure mai and jo jo value changes hui hai unko hatakr wapas lagado
+
+1 update then 2 update net delay fir 3 update 
+direct update to 3 
+react fibre on google -> acdlite/react-fibre-architecture
+
+goal-> inc sustainability for ares like animation, layouts,gestures.
+headline feature-> incremental rendring
+
+key features of fibre -> ability to pause
+abort,reuse work as new update in, the ability to assign priority to different types of updates
+
+reconcilation-> algo react uses to diff one tree with another which parts need to be changed.
+popularly understood as the 'virtual dom'.
+
+update-> change in the data used to render a reactapp. usually the result of 'setstate'. results in a re-render.
+
+Reconciliation is the algorithm behind what is popularly understood as the "virtual DOM." A high-level description goes something like this: when you render a React application, a tree of nodes that describes the app is generated and saved in memory. This tree is then flushed to the rendering environment — for example, in the case of a browser application, it's translated to a set of DOM operations. When the app is updated (usually via setState), a new tree is generated. The new tree is diffed with the previous tree to compute which operations are needed to update the rendered app.
+
+Although Fiber is a ground-up rewrite of the reconciler, the high-level algorithm described in the React docs will be largely the same. The key points are:
+
+Different component types are assumed to generate substantially different trees. React will not attempt to diff them, but rather replace the old tree completely.
+Diffing of lists is performed using keys. Keys should be "stable, predictable, and unique."

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learning events</title>
+</head>
+<body style="background-color: rgb(0, 0, 0) ;color: aliceblue;">
+    <ul id="unordered-list">
+        <li><button id="owl">owl</button> </li>
+        <li ><button id="cat">cat</button></li>
+        <li ><button id="rabbit">rabbit</button></li>
+        <li ><button id="dog">dog</button></li>
+        <li ><a style="color:white" id="google" href = "https://www.google.com/">google</a></li>
+    </ul>
+</body>
+<script>
+    document.getElementById('google').addEventListener('click',function(e){e.defaultprevent()},false);
+    document.getElementById('owl').addEventListener('click',function(e){console.log("owl is clicked")},false);
+    document.getElementById('cat').addEventListener('click',function(e){console.log("cat is clicked");e.stopPropagation()},false);
+</script>
+</html>
+<!--bubbling and capturing - means going from outer to inner is capturing and going from in to out is bubbling
+events:-
+stopPropagation()- stops the proagation of bubbling or capturing
+defaultPrevented()- bool prop, form submission was prevented ,event.defaultprevented will be true
+timestamp()--Returns the time (in milliseconds since the page was loaded) when the event was created.
+target() --- The element that triggered the event (where the event originated).
+toElement()-- - Non-standard, used in older IE browsers. Refers to the element the pointer moved to during a mouseover event.
+
+srcElement() - Another older IE property, similar to target.
+
+currentTarget() - The element that the event listener is attached to.
+- Difference: target = where the event started, currentTarget = where the handler is running.
+
+clientX();ClientY();- Mouse position relative to the viewport (visible area of the browser window).
+
+screenX();screenY()- Mouse position relative to the entire screen (monitor coordinates).
+
+
+altkey()- Boolean → true if the Alt key was pressed during the event.
+
+ctrlkey()-- Boolean → true if the Ctrl key was pressed.
+
+shiftkey()-- Boolean → true if the Shift key was pressed.
+
+keycode() - Numeric code representing the key pressed.
+use event.key eg"enter"
+-->

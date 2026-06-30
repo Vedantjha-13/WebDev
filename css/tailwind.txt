@@ -1,0 +1,42 @@
+display - 'flex' -> how element behaves inside a flexbox container
+ 'flex-shrink' -> control how flex ites shrink when there isnt enough space in a flex container
+
+
+width-> 'w-n'-> control the width of element
+ 'w-max' 'w-min' 'w-fit' 'w-screen'
+
+height - 'h-n' -> control the height property of an element
+ 'h-n' 'h-screen' 'h-fit' 'h-max' 'h-min'
+
+margin -> 'm-n' -> control the spacing outside an element
+'mt-n' 'mr-n' 'ml-n' 'mb-n' 'mx-n' 'my-n' 'm-au'
+
+border-> control the border-width , border-color and border-style
+ border-width-> 'border-px' 
+ border-color-> 'border-color-hexvalue'
+ border-style-> 'border-style'
+ border-radius-> 'rounded' 'rounded-md' 'rounded-lg' 
+padding-'p-n' ->control the spacing inside an element.
+
+bg color-> 'bg-color-hexvalue' -> control the bg-color 
+
+color-> 'text-color-hexvalue' -> control the text color
+
+box shadow-> 'shadow-n'-> letting you add depth and elevation to elements
+
+font-size-> 'text-size' -> control the font size 
+
+font-weight-> 'font-weight'-> control the font weight property
+
+hover-> 'hover:bg-color-hexvalue' --> example - default bg-blue-500
+                                                        hover:bg-blue-700
+
+Transition-> to make hover effect more smooth
+transitions -> 'Transition-colors'
+            -> 'Transition-property:color,background-color,border-color'
+smooth color changes-> 'transition-shadow'
+                    -> 'transition-property:box-shadow'
+
+smooth shadow changes -> 'duration-n' 'transition-duration-Nms'  
+
+dark mode- 'dark:bg-color-hexvalue'

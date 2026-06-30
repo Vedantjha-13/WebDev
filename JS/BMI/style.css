@@ -1,0 +1,12 @@
+body{
+    background-color:black;
+    color: aliceblue;
+    font-family: sans-serif;
+}
+.content{
+    align-items: centre;
+    display: flex;
+}
+#height,#weight{
+    font-size:15px;
+}
